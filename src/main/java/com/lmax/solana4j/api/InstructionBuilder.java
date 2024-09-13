@@ -11,9 +11,9 @@ public interface InstructionBuilder extends InstructionBuilderBase
 {
 
     /**
-     * Builds and returns a message builder with the instructions.
+     * Builds and returns a transaction instruction.
      *
-     * @return a {@link MessageBuilder} object representing the built instructions
+     * @return a {@link TransactionInstruction} object representing the built instruction
      */
-    MessageBuilder build();
+    TransactionInstruction build();
 }
